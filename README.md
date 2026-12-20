@@ -80,3 +80,7 @@ GitHub: [Add your GitHub Profile Link Here]
 ---
 
 ⭐ If you find this project useful, feel free to explore and learn from it.
+
+## 📸 Project Output
+
+![Electricity Bill Output](output.png)
