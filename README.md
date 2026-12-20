@@ -75,7 +75,7 @@ Tejas Sankhala
 
 BCA – Computer Science Student
 
-GitHub: [Add your GitHub Profile Link Here]
+GitHub: [https://github.com/TejasSankhala]
 
 ---
 
