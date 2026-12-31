@@ -2,9 +2,9 @@
 
 int main() {
 
-    int price,units,surcharge;
+    int units;
     char name[29];
-    float bill, final_bill;
+    float bill,surcharge, final_bill;
 
     printf("________________________________________________________________________________________\n");
 
@@ -29,7 +29,11 @@ int main() {
 
     printf("\nUNITS CONSUMED - %d\n",units);
 
-
+   if(units<=0)
+   {
+       printf("\nINVALID UNITS\n");
+       return 0;
+   }
 
     if(units>=1&& units<=100)
     {
@@ -43,7 +47,7 @@ int main() {
          printf("\nBILL = %.2f\n",bill);
     }
 
-    else if(units>=200)
+    else if(units>200)
     {
          bill = units * 7;
          printf("\nBILL = %.2f\n",bill);
@@ -53,7 +57,7 @@ int main() {
     {
         printf("\nSURCHARGE - 5%%\n");
         surcharge = bill*5/100;
-        printf("\nSURCHARGE (IN RUPEE) - %d\n",surcharge);
+        printf("\nSURCHARGE (IN RUPEE) - %.2f\n",surcharge);
         final_bill = bill + surcharge;
         printf("\nFINAL BILL - %.2f\n",final_bill);
     }
